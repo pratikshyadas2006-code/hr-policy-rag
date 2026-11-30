@@ -1,0 +1,20 @@
+# Code of Conduct (HR-05)
+Orbit Labs Pvt. Ltd. - synthetic policy document created for educational use.
+
+## 1. Gifts and Hospitality
+Employees must not accept gifts from vendors, clients or partners with a value above INR 2,000. Any gift above this limit must be declined or reported to HR within 5 working days.
+
+## 2. Conflict of Interest
+Employees must disclose in writing to HR any outside employment, consulting work or financial interest in a competitor, supplier or client. Working for a competitor while employed by the company is not permitted.
+
+## 3. Confidentiality
+Employees must not share confidential company, client or employee information with anyone outside the company. This duty continues after the employee leaves the company.
+
+## 4. Dress Code
+The dress code is business casual from Monday to Thursday. Casual wear is permitted on Fridays.
+
+## 5. Social Media
+Employees must not post confidential information or speak on behalf of the company on social media unless they are authorised by the communications team.
+
+## 6. Reporting Violations
+Suspected violations of this code can be reported to ethics@orbitlabs.example. Reports can be made anonymously, and the company does not tolerate retaliation against anyone who reports in good faith.

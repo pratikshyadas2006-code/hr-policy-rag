@@ -1,0 +1,20 @@
+# Employee Benefits Policy (HR-07)
+Orbit Labs Pvt. Ltd. - synthetic policy document created for educational use.
+
+## 1. Group Health Insurance
+Every employee is covered under a group health insurance policy with a sum insured of INR 5,00,000 per family. The cover includes the employee, spouse and up to 2 dependent children. Parents can be added at the employee's own cost through a premium deducted from salary.
+
+## 2. Life Insurance
+The company provides term life insurance equal to 3 times the employee's annual cost to company (CTC).
+
+## 3. Provident Fund and Gratuity
+The company contributes 12 percent of basic salary to the provident fund. Gratuity is payable to employees who complete 5 years of continuous service.
+
+## 4. Learning Allowance
+Each employee gets a learning allowance of INR 30,000 per financial year for courses, certifications and books. Unused allowance cannot be carried forward.
+
+## 5. Wellness Allowance
+A wellness allowance of INR 6,000 per financial year can be claimed for gym memberships, yoga classes or health check-ups.
+
+## 6. Interns
+Interns are not covered under provident fund, gratuity or life insurance, but they may use the learning resources provided by the company.

@@ -1,0 +1,20 @@
+# IT and Information Security Policy (HR-09)
+Orbit Labs Pvt. Ltd. - synthetic policy document created for educational use.
+
+## 1. Passwords and Authentication
+Passwords must be at least 14 characters long and must be changed every 180 days. Multi-factor authentication is mandatory for email, the VPN and all cloud systems.
+
+## 2. Personal Devices
+Personal phones or laptops can be used for work only after they are enrolled in the company mobile device management (MDM) tool.
+
+## 3. Lost or Stolen Devices
+A lost or stolen laptop or phone that contains company data must be reported to the IT helpdesk within 2 hours of discovery.
+
+## 4. Software and Storage
+Employees must not install unapproved software on company laptops. USB storage devices are disabled by default, and exceptions need written approval from the security team.
+
+## 5. Phishing
+Suspicious emails must be reported to security@orbitlabs.example and must not be forwarded to colleagues. Employees must complete the phishing awareness training every year.
+
+## 6. Returning Equipment
+At the time of exit, all company laptops, access cards and accessories must be returned within 5 working days of the last working day.

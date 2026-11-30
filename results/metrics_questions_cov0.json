@@ -1,0 +1,21 @@
+{
+  "embedding_backend": "tfidf",
+  "generator": "extractive",
+  "num_chunks": 69,
+  "top_k": 3,
+  "min_score": 0.2,
+  "min_coverage": 0.0,
+  "num_questions": 20,
+  "num_answerable": 15,
+  "num_unanswerable": 5,
+  "hit@1_pct": 100.0,
+  "hit@3_pct": 100.0,
+  "fact_recall@3_pct": 100.0,
+  "answer_contains_fact_pct": 93.3,
+  "citation_correct_pct": 93.3,
+  "abstention_accuracy_pct": 60.0,
+  "false_abstention_pct": 6.7,
+  "overall_decision_accuracy_pct": 85.0,
+  "mean_top_score_answerable": 0.406,
+  "mean_top_score_unanswerable": 0.149
+}

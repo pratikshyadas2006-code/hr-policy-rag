@@ -1,0 +1,17 @@
+# Working Hours and Attendance Policy (HR-02)
+Orbit Labs Pvt. Ltd. - synthetic policy document created for educational use.
+
+## 1. Standard Working Hours
+Standard working hours are 9:30 AM to 6:30 PM, Monday to Friday. This includes a lunch break of 45 minutes. The company does not follow a Saturday working schedule.
+
+## 2. Core Hours
+All employees must be available between 11:00 AM and 4:00 PM, which are the core collaboration hours. Meetings are scheduled inside the core hours wherever possible.
+
+## 3. Late Arrival
+Each employee gets a grace of 3 late arrivals per month, with a delay of up to 15 minutes each time. From the fourth late arrival onwards, half a day of casual leave is deducted.
+
+## 4. Overtime and Weekend Work
+The company does not pay cash for overtime. Work on a weekend or public holiday must be approved in advance by the manager and is compensated with a compensatory off (comp-off). A comp-off must be claimed within 30 days of the extra working day.
+
+## 5. Recording Attendance
+Attendance is recorded through the biometric system in the office and through the HR portal check-in when working remotely. Employees must regularise missed entries within 2 working days.

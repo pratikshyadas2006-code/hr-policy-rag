@@ -1,0 +1,20 @@
+# Travel and Expense Reimbursement Policy (HR-04)
+Orbit Labs Pvt. Ltd. - synthetic policy document created for educational use.
+
+## 1. Submission Deadline
+Expense claims must be submitted through the finance portal within 30 days of the expense. Claims submitted after 30 days are not reimbursed except with the written approval of the department head.
+
+## 2. Receipts
+Original receipts or bills are mandatory for every expense above INR 500.
+
+## 3. Travel Entitlements
+For domestic business travel, employees may book economy class flights or AC 2-tier train tickets. Local travel by a personal car is reimbursed at INR 12 per kilometre.
+
+## 4. Hotel and Meals
+The hotel limit is INR 6,000 per night in metro cities and INR 4,000 per night in other cities. The meal allowance is INR 1,200 per day during official travel. Alcohol is never reimbursed.
+
+## 5. Approval Limits
+A reporting manager can approve claims up to INR 25,000. Claims above INR 25,000 need approval from the department head.
+
+## 6. Payment Timeline
+Approved claims are paid into the employee's salary account within 10 working days of approval.

@@ -1,0 +1,13 @@
+[
+ {"id": "H01", "question": "How many paid weeks of leave does a mother get after childbirth?", "answerable": true, "expected_source": "HR-01_leave_policy.txt", "expected_fact": "26 weeks"},
+ {"id": "H02", "question": "On which weekdays must I be physically present in the office?", "answerable": true, "expected_source": "HR-03_remote_work_policy.txt", "expected_fact": "Tuesday, Wednesday and Thursday"},
+ {"id": "H03", "question": "What is the daily meal allowance during official travel?", "answerable": true, "expected_source": "HR-04_expense_reimbursement.txt", "expected_fact": "INR 1,200"},
+ {"id": "H04", "question": "Who investigates sexual harassment complaints?", "answerable": true, "expected_source": "HR-06_grievance_and_posh.txt", "expected_fact": "Internal Committee"},
+ {"id": "H05", "question": "How much learning allowance can I claim each financial year?", "answerable": true, "expected_source": "HR-07_benefits.txt", "expected_fact": "INR 30,000"},
+ {"id": "H06", "question": "How long does a performance improvement plan last?", "answerable": true, "expected_source": "HR-08_performance_review.txt", "expected_fact": "60 days"},
+ {"id": "H07", "question": "How quickly must I report a stolen laptop?", "answerable": true, "expected_source": "HR-09_it_security.txt", "expected_fact": "2 hours"},
+ {"id": "H08", "question": "What is the maternity leave policy for surrogacy?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "H09", "question": "Does the company reimburse my mobile phone bill?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "H10", "question": "Who is the chief executive officer of Orbit Labs?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "H11", "question": "Is there a relocation bonus when I transfer to another city?", "answerable": false, "expected_source": null, "expected_fact": null}
+]

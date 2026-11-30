@@ -1,0 +1,22 @@
+[
+ {"id": "Q01", "question": "How many casual leave days do I get in a year?", "answerable": true, "expected_source": "HR-01_leave_policy.txt", "expected_fact": "8 days"},
+ {"id": "Q02", "question": "How many days of earned leave can I carry forward to next year?", "answerable": true, "expected_source": "HR-01_leave_policy.txt", "expected_fact": "30 days"},
+ {"id": "Q03", "question": "When do I need a medical certificate for sick leave?", "answerable": true, "expected_source": "HR-01_leave_policy.txt", "expected_fact": "2 consecutive days"},
+ {"id": "Q04", "question": "What are the standard office timings?", "answerable": true, "expected_source": "HR-02_working_hours_attendance.txt", "expected_fact": "9:30 AM to 6:30 PM"},
+ {"id": "Q05", "question": "How many days per week can I work from home?", "answerable": true, "expected_source": "HR-03_remote_work_policy.txt", "expected_fact": "2 days per week"},
+ {"id": "Q06", "question": "How much is the home office allowance?", "answerable": true, "expected_source": "HR-03_remote_work_policy.txt", "expected_fact": "INR 15,000"},
+ {"id": "Q07", "question": "What is the deadline for submitting an expense claim?", "answerable": true, "expected_source": "HR-04_expense_reimbursement.txt", "expected_fact": "30 days"},
+ {"id": "Q08", "question": "What is the hotel limit per night in metro cities?", "answerable": true, "expected_source": "HR-04_expense_reimbursement.txt", "expected_fact": "INR 6,000"},
+ {"id": "Q09", "question": "What is the maximum value of a gift I can accept from a vendor?", "answerable": true, "expected_source": "HR-05_code_of_conduct.txt", "expected_fact": "INR 2,000"},
+ {"id": "Q10", "question": "Within what time must a sexual harassment complaint be filed with the Internal Committee?", "answerable": true, "expected_source": "HR-06_grievance_and_posh.txt", "expected_fact": "3 months"},
+ {"id": "Q11", "question": "What is the sum insured under the group health insurance?", "answerable": true, "expected_source": "HR-07_benefits.txt", "expected_fact": "5,00,000"},
+ {"id": "Q12", "question": "After how many months of service does the promotion eligibility start and what rating is needed?", "answerable": true, "expected_source": "HR-08_performance_review.txt", "expected_fact": "12 months"},
+ {"id": "Q13", "question": "How long must my password be and how often should it be changed?", "answerable": true, "expected_source": "HR-09_it_security.txt", "expected_fact": "14 characters"},
+ {"id": "Q14", "question": "What is the notice period for a confirmed employee?", "answerable": true, "expected_source": "HR-10_separation_notice.txt", "expected_fact": "60 days"},
+ {"id": "Q15", "question": "How soon after my last day is the full and final settlement paid?", "answerable": true, "expected_source": "HR-10_separation_notice.txt", "expected_fact": "45 days"},
+ {"id": "Q16", "question": "How many stock options (ESOPs) will I receive when I join?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "Q17", "question": "Does the company offer a paid sabbatical after five years?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "Q18", "question": "Can I bring my dog to the office?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "Q19", "question": "What is the company's cafeteria menu for Monday?", "answerable": false, "expected_source": null, "expected_fact": null},
+ {"id": "Q20", "question": "What is the leave policy for adopting a child?", "answerable": false, "expected_source": null, "expected_fact": null}
+]
